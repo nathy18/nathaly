@@ -1,0 +1,104 @@
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box; /* Añadido para que los paddings no rompan el ancho */
+}
+
+/* 2. Fondo del espacio profundo con un ligero tinte azul cósmico */
+.fondopagina {
+	background-color: #0b0f19;
+	background-image: radial-gradient(circle at top right, rgba(29, 78, 216, 0.15), transparent), 
+	                  radial-gradient(circle at bottom left, rgba(236, 72, 153, 0.1), transparent);
+	background-attachment: fixed;
+	font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* 3. El contenedor principal: Ahora parece una pantalla holográfica flotante */
+.encabezado, .menudecontenido {
+	background-color: rgba(15, 23, 42, 0.75); /* Fondo oscuro semitransparente moderno */
+	backdrop-filter: blur(8px); /* Efecto de cristal esmerilado premium */
+	width: 90%;
+	max-width: 1100px;
+	padding: 20px;
+	margin: 30px auto;
+	border-radius: 16px; /* Bordes suavizados modernos */
+}
+
+/* 4. Bordes con luz de neón azul cian (identidad espacial) */
+.encabezado {
+	border-color: #00f0ff; /* Azul neón brillante */
+	border-width: 2px;
+	border-style: solid;
+	box-shadow: 0 0 20px rgba(0, 240, 255, 0.2); /* Resplandor exterior */
+}
+
+/* 5. Alineación del logo y texto (tu estructura intacta) */
+#logotexto {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	gap: 20px; /* Despega la imagen del texto sutilmente */
+	margin-bottom: 15px;
+}
+
+.imagen {
+	filter: drop-shadow(0 0 8px rgba(0, 240, 255, 0.6)); /* El logo también brilla */
+}
+
+#TITULOPRINCIPAL {
+	text-align: center;
+	letter-spacing: 2px;
+}
+
+/* Letras del título: Mezcla de rosa/neón y blanco estelar */
+.E {
+	color: #ff007f; /* Rosa/Fucsia Cyberpunk ultra llamativo */
+	font-family: 'Orbitron', 'Century Gothic', sans-serif; /* Tipografía futurista */
+	font-weight: 800;
+	text-shadow: 0 0 10px rgba(255, 0, 127, 0.5);
+}
+
+.PRO {
+	color: #ffffff; /* Blanco estelar puro para contrastar */
+	font-family: 'Orbitron', 'Century Gothic', sans-serif;
+	font-weight: 300;
+	text-shadow: 0 0 5px rgba(255, 255, 255, 0.5);
+}
+
+/* 6. Barra de navegación estilizada como tablero de nave espacial */
+.menudeopciones {
+	background-color: rgba(0, 240, 255, 0.05);
+	border: 1px solid rgba(0, 240, 255, 0.2);
+	border-radius: 8px;
+	overflow: hidden;
+}
+
+/* Elementos de la lista flotados a la derecha (tus clases originales) */
+.opciones {
+	list-style: none;
+	float: right;
+	background-color: transparent; /* Quitamos el fondo fijo para que luzca el hover */
+} 
+
+/* Enlaces del menú */
+.enlaces {
+	padding: 12px 24px;	
+	display: block;
+	color: #e2e8f0;
+	text-decoration: none;
+	font-weight: 600;
+	font-size: 0.9rem;
+	letter-spacing: 1px;
+	transition: all 0.4s ease; /* Transición más rápida y fluida que los 2s anteriores */
+}
+
+/* 7. Efecto Hover interactivo de hiperespacio */
+.opciones:hover {
+	background-color: #ff007f; /* Cambia a fucsia brillante */
+	box-shadow: 0 0 15px #ff007f; /* Resplandor al pasar el cursor */
+}
+
+.opciones:hover .enlaces {
+	color: #ffffff;
+	transform: scale(1.05); /* El texto se agranda un poquito al interactuar */
+}
